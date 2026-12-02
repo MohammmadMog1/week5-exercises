@@ -1,0 +1,23 @@
+[
+  {
+    "id": "E001",
+    "description": "Lunch",
+    "category": "Food",
+    "amount": 20,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "E002",
+    "description": "Taxi",
+    "category": "Transport",
+    "amount": 30,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "E003",
+    "description": "Groceries",
+    "category": "Food",
+    "amount": 100,
+    "date": "2026-12-02"
+  }
+]
